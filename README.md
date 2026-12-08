@@ -1,8 +1,6 @@
-# Hi, I'm Sourav 👋
+# Hi, I'm Sourav 👋, a web developer with a passion for frontend technologies. I also love to explore machine learning algorithms with real-world impacts.
 
-Frontend Developer with full-stack experience. I also love to explore machine learning algorithms with real-world impacts.
-
-I build scalable web applications and explore ML solutions for energy forecasting, sustainability and anomaly detection.
+I build scalable web applications and explore ML solutions for energy forecasting, sustainability and anomaly detection. Occasionally, I write articles in dev community, please check out my articles [here](https://dev.to/sourav_bhowmik_73d35592ab).
 
 ---
 
@@ -15,27 +13,11 @@ Highly streamlined web interface for smooth legal workflows and license manageme
 - Role-based user tracking
 - React-based dynamic log loading
 
-### 🔹 Data Explorer
-A React-based web application for uploading and visualizing structured datasets.
+### 🔹 Real-time Chess (ongoing)
+gRPC-based chess game with multiplayer functionality
 
-- Dynamic file upload handling
-- Interactive data visualization
-- Clean component architecture
-- Focus on UX and performance
-
-### 🔹 NotePilot (Fullstack)
-A full-stack note management system with authentication.
-
-**Frontend:**
-- React
-- Responsive UI
-- JWT authentication flow
-- Protected routes
-
-**Backend:**
-- REST API
-- CRUD operations
-- Secure auth handling
+- Bun + Hono web application server and routing
+- Client streaming with gRPC
   
 ### 🔹 Beverage Management System
 A structured CRUD-based management system.
