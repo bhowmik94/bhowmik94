@@ -6,7 +6,7 @@ I build scalable web applications and explore ML solutions for energy forecastin
 
 ## 🚀 Featured Projects
 
-### 🔹 LicenseDB-UI (Siemens AG)
+### 🔹 LicenseDb-UI (Siemens AG)
 Highly streamlined web interface for smooth legal workflows and license management.
 
 - React + Go full-stack system
